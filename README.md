@@ -1,16 +1,17 @@
-## Hi there 👋
+# Dyo-deev
 
-<!--
-**Dyo-deev/Dyo-deev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building **Boone** — an AI build agent that turns a request from an iPhone into a real iOS build on a Mac.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Boone** — AI agent and iOS build pipeline: request from phone, build with Xcode on Mac, unsigned IPA back for signing
+- **nova** — always-on Linux server running agents, tunnels and build services
+- **Mac build runners** — GitHub Actions and cloud Mac CI for Xcode builds
+
+## Stack
+
+Swift · SwiftUI · Xcode · Python · TypeScript · GitHub Actions · Linux
+
+## Focus
+
+Real builds, real devices, no clones: rebuild apps from source, verify every deliverable, ship from an iPhone.
